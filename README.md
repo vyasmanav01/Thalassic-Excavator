@@ -16,10 +16,10 @@ The project involved developing and simulating an excavator system using Wokwi.
 - Tested the project functionality through Wokwi simulation.
 
 ## Simulation
-Wokwi Project Link: [Insert your Wokwi link here]
+Wokwi Project Link: https://wokwi.com/projects/465729801392530433
 
 ## Source Code
-See `thalassic_excavator.ino`.
+See Source code is available in my Wokwi simulation only ,click on above link to access this masterpiece
 
 ## Circuit Diagram
 See `circuit_diagram.png`.
