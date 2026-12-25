@@ -1,0 +1,42 @@
+Embedded Task - Spider EE Task 1
+
+Wokwi Circuit Link:
+https://wokwi.com/projects/465729801392530433
+
+Completed Levels:
+Level 0 - Interface and Physical Base
+Level 1 - Seismic Feedback and Safety Interlocks
+Level 2 - Trench Mapping and Memory Logging
+Level 3 - Core Sample Transmission
+
+Major Features:
+- Arduino Mega used as the main controller
+- OLED menu-driven interface
+- Joystick-based menu navigation
+- Select and Back buttons implemented using hardware interrupts
+- Control Drill mode
+- Stepper motor used as depth winch
+- Servo motor used as drill tilt mechanism
+- Real-time OLED telemetry: depth, tilt, jerk, status
+- No delay() used
+- MPU6050 gyroscope-based jerk calculation
+- RGB LED vibration indication from blue to red
+- Buzzer alert during hard rock detection
+- Drill jam state implemented
+- Downward motion blocked when drill is stuck
+- Upward/retract motion allowed during jam
+- Jam resets after full retraction
+- MAX7219 32x8 dot matrix used for hazard mapping
+- Hazard depth, jerk, and tilt position logged in memory
+- View Readings menu added
+- Dot matrix bar graph for hazard readings
+- Memory overflow handled safely with maximum hazard limit
+- Send Data menu added
+- Excavation Yield Score calculated
+- 11-bit optical transmission frame implemented using LED
+- Non-blocking LED transmission using millis()
+
+Extra Notes:
+The 32x8 matrix was treated as four 8x8 MAX7219 modules. Vertical position represents depth from 0 to 7, and horizontal position represents drill tilt/path based on servo angle.
+
+Since Wokwi does not physically simulate real drilling vibration, MPU6050 threshold testing was verified by adjusting sensor values/threshold values during simulation.
